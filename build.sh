@@ -162,8 +162,7 @@ dnf5 -y install tlp tlp-pd powertop acpi nmon
 # rpm-ostree install power-profiles-daemon
 # - xorg-x11-drv-nvidia-cuda
 # These are needed for pdftools inside emacs
-dnf5 -y install autoconf automake gcc gcc-c++ libpng-devel pipewire-devel pipewire-libs rust-pipewire-devel make ninja-build libvterm poppler poppler-devel poppler-glib-devel pdf-tools pkgconf patch
-dnf5 -y install global
+dnf5 -y install autoconf automake gcc gcc-c++ libpng-devel pipewire-devel pipewire-libs rust-pipewire-devel make ninja-build libvterm poppler poppler-devel poppler-glib-devel pdf-tools pkgconf patch emacs global
 
 ########################################################################################################
 # NEW SORT BY PURPOSE
