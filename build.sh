@@ -50,7 +50,9 @@ dnf5 -y copr enable lionheartp/Hyprland
 
 curl -fsSL https://fedorapeople.org/groups/virt/virtio-win/virtio-win.repo | tee /etc/yum.repos.d/virtio-win.repo
 
-curl -fsSL https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo | tee /etc/yum.repos.d/terra.repo
+# curl -fsSL https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo | tee /etc/yum.repos.d/terra.repo
+# dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$RELEASE' terra-release
+dnf5 -y install --nogpgcheck --repofrompath='terra,https://fyralabs.com' terra-release
 # dnf config-manager --add-repo https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
 
 # lower is higher
