@@ -54,8 +54,6 @@ dnf5 repolist --all
 
 dnf5 -y config-manager enable terra
 
-cat /etc/yum.repos.d/terra.repo
-
 # TERRAREPO=https://fyralabs.com/terra$RELEASE
 # curl -fsSL https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo | tee /etc/yum.repos.d/terra.repo
 # dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$RELEASE' terra-release
