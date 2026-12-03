@@ -50,8 +50,6 @@ dnf5 -y copr enable lionheartp/Hyprland
 
 curl -fsSL https://fedorapeople.org/groups/virt/virtio-win/virtio-win.repo | tee /etc/yum.repos.d/virtio-win.repo
 
-dnf5 repolist --all
-
 dnf5 -y config-manager enable terra
 
 # TERRAREPO=https://fyralabs.com/terra$RELEASE
@@ -60,13 +58,19 @@ dnf5 -y config-manager enable terra
 # dnf5 -y install --nogpgcheck --repofrompath="terra,$TERRAREPO" terra-release
 # dnf config-manager --add-repo https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
 
+dnf5 config-manager setopt copr:copr.fedorainfracloud.org:yalter:niri-git.priority=1 
+dnf5 config-manager setopt copr:copr.fedorainfracloud.org:errornointernet:quickshell.priority=2 
+dnf5 config-manager setopt copr:copr.fedorainfracloud.org:errornointernet:walker.priority=2
+dnf5 config-manager setopt copr:copr.fedorainfracloud.org:lionheartp:Hyprland.priority=3
+dnf5 config-manager setopt terra.priority=4
+
 dnf5 repolist --all
 
 # lower is higher
-echo "priority=1" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:yalter:niri-git.repo
-echo "priority=2" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:errornointernet:quickshell.repo
-echo "priority=2" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:errornointernet:walker.repo
-echo "priority=3" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:lionheartp:Hyprland.repo
+# echo "priority=1" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:yalter:niri-git.repo
+# echo "priority=2" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:errornointernet:quickshell.repo
+# echo "priority=2" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:errornointernet:walker.repo
+# echo "priority=3" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:lionheartp:Hyprland.repo
 # echo "priority=4" | tee -a /etc/yum.repos.d/terra.repo
 # echo "priority=10" | tee -a /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:ackerman:nexus.repo
 
