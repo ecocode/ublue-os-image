@@ -48,6 +48,7 @@ dnf5 -y copr enable errornointernet/walker
 # dnf5 -y copr enable blacktau/hyprland
 dnf5 -y copr enable lionheartp/Hyprland
 
+dnf5 repolist --all
 # curl -fsSL https://fedorapeople.org/groups/virt/virtio-win/virtio-win.repo | tee /etc/yum.repos.d/virtio-win.repo
 
 dnf5 -y config-manager enable virtio-win-stable
