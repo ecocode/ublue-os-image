@@ -58,8 +58,8 @@ dnf5 -y config-manager enable terra
 # dnf5 -y install --nogpgcheck --repofrompath="terra,$TERRAREPO" terra-release
 # dnf config-manager --add-repo https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
 
-dnf5 config-manager setopt copr:copr.fedorainfracloud.org:yalter:niri-git.priority=1 
-dnf5 config-manager setopt copr:copr.fedorainfracloud.org:errornointernet:quickshell.priority=2 
+dnf5 config-manager setopt copr:copr.fedorainfracloud.org:yalter:niri-git.priority=1
+dnf5 config-manager setopt copr:copr.fedorainfracloud.org:errornointernet:quickshell.priority=2
 dnf5 config-manager setopt copr:copr.fedorainfracloud.org:errornointernet:walker.priority=2
 dnf5 config-manager setopt copr:copr.fedorainfracloud.org:lionheartp:Hyprland.priority=3
 dnf5 config-manager setopt terra.priority=4
@@ -152,7 +152,7 @@ dnf5 -y install xdg-desktop-portal-gtk adw-gtk3-theme nwg-look
 dnf5 -y install --setopt=install_weak_deps=False noctalia
 dnf5 -y install cliphist matugen brightnessctl
 # for compiling somewm and pinnacle, see repository
-dnf5 -y install meson luajit luajit-devel lua-lgi cairo-devel pango-devel gdk-pixbuf2-devel wayland-devel wayland-protocols-devel libinput-devel libxkbcommon-devel libdrm-devel xorg-x11-server-Xwayland xorg-x11-server-Xwayland-devel libxcb-devel xcb-util-devel xcb-util-wm-devel xcb-util-renderutil-devel dbus-devel glib2-devel libasan libubsan protobuf-compiler 
+dnf5 -y install meson luajit luajit-devel lua-lgi cairo-devel pango-devel gdk-pixbuf2-devel wayland-devel wayland-protocols-devel libinput-devel libxkbcommon-devel libdrm-devel xorg-x11-server-Xwayland xorg-x11-server-Xwayland-devel libxcb-devel xcb-util-devel xcb-util-wm-devel xcb-util-renderutil-devel dbus-devel glib2-devel libasan libubsan protobuf-compiler
 # wlroots0.19-devel
 
 dnf5 -y install ncurses-devel
@@ -175,7 +175,7 @@ dnf5 -y install tlp tlp-pd powertop acpi nmon
 # rpm-ostree install power-profiles-daemon
 # - xorg-x11-drv-nvidia-cuda
 # These are needed for pdftools inside emacs
-dnf5 -y install autoconf automake gcc gcc-c++ libpng-devel pipewire-devel pipewire-libs rust-pipewire-devel make ninja-build libvterm poppler poppler-devel poppler-glib-devel pdf-tools pkgconf patch emacs global
+dnf5 -y install autoconf automake make gcc gcc-c++ libpng-devel pipewire-devel pipewire-libs rust-pipewire-devel make ninja-build libvterm poppler poppler-devel poppler-glib-devel pdf-tools pkgconf patch emacs global zlib-devel
 
 ########################################################################################################
 # NEW SORT BY PURPOSE
