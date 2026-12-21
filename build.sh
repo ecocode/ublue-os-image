@@ -14,7 +14,7 @@ RELEASE="$(rpm -E %fedora)"
 
 # enable copr repos
 # dnf5 -y copr enable alternateved/bleeding-emacs
-dnf5 -y copr enable dejan/lazygit
+dnf5 -y copr enable boobaa/lazygit
 dnf5 -y copr enable atim/nushell
 dnf5 -y copr enable atim/starship
 dnf5 -y copr enable nucleo/gocryptfs
@@ -175,7 +175,7 @@ dnf5 -y install tlp tlp-pd powertop acpi nmon
 # rpm-ostree install power-profiles-daemon
 # - xorg-x11-drv-nvidia-cuda
 # These are needed for pdftools inside emacs
-dnf5 -y install autoconf automake make gcc libgccjit-devel gcc-c++ libjpeg-devel libpng-devel pipewire-devel pipewire-libs rust-pipewire-devel make ninja-build libvterm poppler poppler-devel poppler-glib-devel pdf-tools pkgconf patch emacs global zlib-devel
+dnf5 -y install autoconf automake make gcc libgccjit-devel gcc-c++ libjpeg-devel libpng-devel pipewire-devel pipewire-libs rust-pipewire-devel make ninja-build libvterm poppler poppler-devel poppler-glib-devel pdf-tools pkgconf patch global zlib-devel
 
 ########################################################################################################
 # NEW SORT BY PURPOSE
