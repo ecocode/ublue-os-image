@@ -108,6 +108,8 @@ curl --output-dir /usr/Downloads -O https://downloads.1password.com/linux/rpm/st
 # rm 1password-latest.rpm
 # rm 1password-cli-latest.rpm
 
+dnf5 -y install ca-certificates
+
 # needed for creality print
 dnf5 -y install bzip2 bzip2-libs
 
