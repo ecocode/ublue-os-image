@@ -74,6 +74,12 @@ FROM ghcr.io/ublue-os/aurora-nvidia-open:latest
 RUN rpm --import https://d2t3ff60b2tol4.cloudfront.net/repomd.xml.key
 COPY etc/yum.repos.d/insync.repo /etc/yum.repos.d/insync.repo
 
+COPY etc/yum.repos.d/teamviewer.repo /etc/yum.repos.d/teamviewer.repo
+RUN mkdir -p /var/opt && \
+    rpm --import https://linux.teamviewer.com/pubkey/currentkey.asc && \
+    dnf -y install teamviewer && \
+    rm -f /etc/yum.repos.d/teamviewer.repo
+
 ## 2026.01.29 - added to install 1password in the image
 # rpm import seems to fail
 # remove old key
