@@ -120,7 +120,7 @@ dnf5 -y install atool akregator mailcap msmtp
 dnf5 -y install bat
 # - bettercap
 # - blueman
-dnf5 -y install cryfs digikam toolbox distrobox dconf-editor dolphin entr thunar thunar-archive-plugin insync teamviewer
+dnf5 -y install cryfs digikam toolbox distrobox dconf-editor dolphin entr thunar thunar-archive-plugin insync
 # epiphany is the package name of gnome web
 # - epiphany
 dnf5 -y install eza fastfetch fbreader fd-find firewall-config fzf gh glances glibc-locale-source gocryptfs grim gparted gvfs-gphoto2 gvfs-afc hotspot imv
@@ -206,7 +206,7 @@ dnf5 -y install gtk4-devel libadwaita-devel libadwaita webkit2gtk4.1 webkit2gtk4
 # rpm-ostree install taskopen
 
 # development tools
-dnf5 -y install tmux zellij lazygit git zoxide gitcomet
+dnf5 -y install tmux zellij lazygit git zoxide
 dnf5 -y install kitty kitty-terminfo ghostty starship
 # wezterm
 # rpm-ostree install tilix ghostty ghostty-fish-completion ghostty-terminfo
