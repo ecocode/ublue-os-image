@@ -77,7 +77,8 @@ COPY etc/yum.repos.d/insync.repo /etc/yum.repos.d/insync.repo
 COPY etc/yum.repos.d/teamviewer.repo /etc/yum.repos.d/teamviewer.repo
 RUN rm -rf /opt && mkdir -p /opt/teamviewer && \
     rpm --import https://linux.teamviewer.com/pubkey/currentkey.asc && \
-    dnf5 -y install teamviewer && \
+    dnf5 -y install --setopt=tsflags=noscripts teamviewer && \
+    ln -sf /opt/teamviewer/tv_bin/script/teamviewer /usr/bin/teamviewer && \
     rm -f /etc/yum.repos.d/teamviewer.repo
 
 ## 2026.01.29 - added to install 1password in the image
