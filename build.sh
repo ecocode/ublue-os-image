@@ -120,7 +120,7 @@ dnf5 -y install atool akregator mailcap msmtp
 dnf5 -y install bat
 # - bettercap
 # - blueman
-dnf5 -y install cryfs digikam toolbox distrobox dconf-editor dolphin entr thunar thunar-archive-plugin insync
+dnf5 -y install cryfs digikam toolbox distrobox dconf-editor dolphin entr thunar thunar-archive-plugin insync teamviewer
 # epiphany is the package name of gnome web
 # - epiphany
 dnf5 -y install eza fastfetch fbreader fd-find firewall-config fzf gh glances glibc-locale-source gocryptfs grim gparted gvfs-gphoto2 gvfs-afc hotspot imv
