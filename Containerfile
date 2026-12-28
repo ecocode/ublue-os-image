@@ -75,7 +75,7 @@ RUN rpm --import https://d2t3ff60b2tol4.cloudfront.net/repomd.xml.key
 COPY etc/yum.repos.d/insync.repo /etc/yum.repos.d/insync.repo
 
 COPY etc/yum.repos.d/teamviewer.repo /etc/yum.repos.d/teamviewer.repo
-RUN mkdir -p /var/opt && \
+RUN mkdir -p /opt/teamviewer && \
     rpm --import https://linux.teamviewer.com/pubkey/currentkey.asc && \
     dnf5 -y install teamviewer
 # && \
