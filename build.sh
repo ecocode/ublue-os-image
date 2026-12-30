@@ -212,7 +212,7 @@ dnf5 -y install kitty kitty-terminfo ghostty starship
 # rpm-ostree install tilix ghostty ghostty-fish-completion ghostty-terminfo
 dnf5 -y install fish nushell direnv
 # rpm-ostree install neovim kakoune tree-sitter-cli global
-dnf5 -y install the_silver_searcher ripgrep
+dnf5 -y install the_silver_searcher
 # rpm-ostree install cuda-toolkit nvidia-gds
 
 # text pdf stuff
